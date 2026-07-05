@@ -1,0 +1,66 @@
+{
+  "provinces": [
+    { "province_id": 1, "name": "Western" },
+    { "province_id": 2, "name": "Central" },
+    { "province_id": 3, "name": "Southern" },
+    { "province_id": 4, "name": "Northern" },
+    { "province_id": 5, "name": "Eastern" },
+    { "province_id": 6, "name": "North Western" },
+    { "province_id": 7, "name": "North Central" },
+    { "province_id": 8, "name": "Uva" },
+    { "province_id": 9, "name": "Sabaragamuwa" }
+  ],
+  "districts": [
+    { "district_id": 1, "name": "Colombo", "province_id": 1 },
+    { "district_id": 2, "name": "Gampaha", "province_id": 1 },
+    { "district_id": 3, "name": "Kalutara", "province_id": 1 },
+    { "district_id": 4, "name": "Kandy", "province_id": 2 },
+    { "district_id": 5, "name": "Matale", "province_id": 2 },
+    { "district_id": 6, "name": "Nuwara Eliya", "province_id": 2 },
+    { "district_id": 7, "name": "Galle", "province_id": 3 },
+    { "district_id": 8, "name": "Matara", "province_id": 3 },
+    { "district_id": 9, "name": "Hambantota", "province_id": 3 },
+    { "district_id": 10, "name": "Jaffna", "province_id": 4 },
+    { "district_id": 11, "name": "Kilinochchi", "province_id": 4 },
+    { "district_id": 12, "name": "Mannar", "province_id": 4 },
+    { "district_id": 13, "name": "Vavuniya", "province_id": 4 },
+    { "district_id": 14, "name": "Mullaitivu", "province_id": 4 },
+    { "district_id": 15, "name": "Trincomalee", "province_id": 5 },
+    { "district_id": 16, "name": "Batticaloa", "province_id": 5 },
+    { "district_id": 17, "name": "Ampara", "province_id": 5 },
+    { "district_id": 18, "name": "Kurunegala", "province_id": 6 },
+    { "district_id": 19, "name": "Puttalam", "province_id": 6 },
+    { "district_id": 20, "name": "Anuradhapura", "province_id": 7 },
+    { "district_id": 21, "name": "Polonnaruwa", "province_id": 7 },
+    { "district_id": 22, "name": "Badulla", "province_id": 8 },
+    { "district_id": 23, "name": "Moneragala", "province_id": 8 },
+    { "district_id": 24, "name": "Ratnapura", "province_id": 9 },
+    { "district_id": 25, "name": "Kegalle", "province_id": 9 }
+  ],
+  "stations": [
+    { "station_id": 1, "name": "Colombo Central Bus", "district_id": 1 },
+    { "station_id": 2, "name": "Galle Road Depot", "district_id": 1 },
+    { "station_id": 3, "name": "Kandy City Hub", "district_id": 4 },
+    { "station_id": 4, "name": "Jaffna Transport Center", "district_id": 10 },
+    { "station_id": 5, "name": "Galle Fort Station", "district_id": 7 },
+    { "station_id": 6, "name": "Kurunegala Main Stand", "district_id": 18 },
+    { "station_id": 7, "name": "Anuradhapura Terminal", "district_id": 20 },
+    { "station_id": 8, "name": "Ratnapura Bus Station", "district_id": 24 }
+  ],
+  "vehicles": [
+    { "vehicle_id": 1, "reg_number": "NP-1234", "device_id": "DEV-001", "station_id": 1 },
+    { "vehicle_id": 2, "reg_number": "NP-5678", "device_id": "DEV-002", "station_id": 1 },
+    { "vehicle_id": 3, "reg_number": "NC-4321", "device_id": "DEV-003", "station_id": 3 },
+    { "vehicle_id": 4, "reg_number": "NC-8765", "device_id": "DEV-004", "station_id": 3 },
+    { "vehicle_id": 5, "reg_number": "ND-2468", "device_id": "DEV-005", "station_id": 5 },
+    { "vehicle_id": 6, "reg_number": "NW-1357", "device_id": "DEV-006", "station_id": 6 }
+  ],
+  "pings": [
+    { "ping_id": 1, "vehicle_id": 1, "timestamp": "2025-06-01T08:00:00Z", "lat": 6.9271, "lng": 79.8612, "speed": 45 },
+    { "ping_id": 2, "vehicle_id": 1, "timestamp": "2025-06-01T08:05:00Z", "lat": 6.9340, "lng": 79.8528, "speed": 50 },
+    { "ping_id": 3, "vehicle_id": 1, "timestamp": "2025-06-01T08:10:00Z", "lat": 6.9410, "lng": 79.8440, "speed": 48 },
+    { "ping_id": 4, "vehicle_id": 2, "timestamp": "2025-06-01T09:00:00Z", "lat": 6.9100, "lng": 79.8700, "speed": 30 },
+    { "ping_id": 5, "vehicle_id": 3, "timestamp": "2025-06-01T10:00:00Z", "lat": 7.2906, "lng": 80.6337, "speed": 35 },
+    { "ping_id": 6, "vehicle_id": 3, "timestamp": "2025-06-01T10:15:00Z", "lat": 7.3000, "lng": 80.6400, "speed": 40 }
+  ]
+}
